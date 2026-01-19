@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&display=swap" rel="stylesheet">
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background-image: url("https://i.pinimg.com/1200x/2e/6d/47/2e6d477b71a3b721486cb94d326cbbb8.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Baloo 2', cursive;
+    text-align: center;
+    overflow: hidden;
+  }
+
+  /* Quadro atrás do texto */
+  .text-box {
+    background: rgba(247, 198, 221, 0.85); /* rosa claro combinando */
+    border-radius: 24px;
+    padding: 30px 35px;
+    margin-bottom: 40px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  }
+
+  h1 {
+    margin: 0;
+    color: #2b0f3f; /* roxo bem escuro */
+    font-size: 30px;
+    text-transform: uppercase;
+    line-height: 1.35;
+  }
+
+  .line {
+    display: block; /* força quebra real de linha */
+  }
+
+  .buttons {
+    display: flex;
+    gap: 30px;
+  }
+
+  button {
+    font-family: 'Baloo 2', cursive;
+    font-size: 22px;
+    font-weight: 800;
+    padding: 12px 36px;
+    border: none;
+    border-radius: 25px;
+    background-color: #f7c6dd;
+    color: #4b1f6f;
+    cursor: pointer;
+  }
+</style>
+</head>
+
+<body>
+
+  <div class="text-box">
+    <h1>
+      <span class="line">FICAR DE CHAMEGUINHOS JUNTOS</span>
+      <span class="line">DA PRÓXIMA VEZ QUE EU FOR AÍ?</span>
+    </h1>
+  </div>
+
+  <div class="buttons">
+    <button onclick="location.href='sim.html'">SIM</button>
+    <button id="nao">NÃO</button>
+  </div>
+
+  <script>
+    const nao = document.getElementById("nao");
+
+    nao.addEventListener("mouseover", () => {
+      nao.style.position = "absolute";
+      nao.style.left = Math.random() * (window.innerWidth - nao.offsetWidth) + "px";
+      nao.style.top = Math.random() * (window.innerHeight - nao.offsetHeight) + "px";
+    });
+  </script>
+
+</body>
+</html>
